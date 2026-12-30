@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="856" height="356" viewBox="0 0 856 356" role="img" aria-labelledby="title desc">
-<title id="title">邢天祥的终端名片</title><desc id="desc">终端里输入 whoami 后逐行打印输出。左侧是小白狗汉堡和长毛猫图图的字符画像：汉堡蹦两下凑到图图身边，两只把头靠向对方，中间冒出一颗爱心，图图慢慢眨眼、翘起尾巴，然后各自回位。右侧是邢天祥的 AI 应用开发方向和技术栈，底部轮播三个公开项目。</desc>
+<title id="title">邢天祥的终端名片</title><desc id="desc">终端里输入 whoami 后逐行打印输出。左侧是小白狗汉堡和长毛猫图图的字符画像：汉堡蹦两下凑到图图身边，两只把头靠向对方，中间冒出一颗爱心，图图慢慢眨眼、翘起尾巴，然后各自回位。右侧是邢天祥的 AI 应用开发方向和技术栈，底部轮播两个公开项目。</desc>
 <style>.mono{font-family:"SF Mono",Consolas,Menlo,"Liberation Mono","Courier New",monospace}
 .sans{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
 .p{animation:print .1s linear backwards}@keyframes print{from{opacity:0}}
@@ -20,9 +20,9 @@
 @keyframes heart{0%,11.58%{opacity:0;transform:translateY(0) scale(.5)}11.67%{opacity:1;transform:translateY(0) scale(.5);animation-timing-function:ease-out}13.75%{transform:translateY(-1px) scale(1.12)}15.42%{transform:translateY(-2px) scale(1)}20.83%{opacity:1;transform:translateY(-6px) scale(1)}25%,100%{opacity:0;transform:translateY(-9px) scale(1)}}
 .tail{animation:tail 12s ease-in-out infinite}
 @keyframes tail{0%,100%{transform:none}12.5%,35%{transform:none}20%,26.67%{transform:translate(calc(-1.50px * var(--c)),calc(-9px * var(--c)))}63.33%,73.33%{transform:none}67.5%,67.5%{transform:translate(calc(-0.83px * var(--c)),calc(-5px * var(--c)))}}
-.job{opacity:0;animation:entry 15s ease-in-out infinite backwards}
-.j0{opacity:1;animation-delay:2.42s}.j1{animation-delay:7.42s}.j2{animation-delay:12.42s}
-@keyframes entry{0%,33.333%,100%{opacity:0;transform:translateY(3px)}2%,31.5%{opacity:1;transform:translateY(0)}}
+.job{opacity:0;animation:entry 10s ease-in-out infinite backwards}
+.j0{opacity:1;animation-delay:2.42s}.j1{animation-delay:7.42s}
+@keyframes entry{0%,50%,100%{opacity:0;transform:translateY(3px)}3%,47%{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="856" height="356" rx="12" fill="#0d1117"/><path d="M12 0h832a12 12 0 0 1 12 12v20H0V12A12 12 0 0 1 12 0" fill="#151b23"/><path d="M0 32.5h856" stroke="#2d3641"/>
 <g fill="#454748"><circle cx="21" cy="16.5" r="5"/><circle cx="37" cy="16.5" r="5"/><circle cx="53" cy="16.5" r="5"/></g>
@@ -61,9 +61,6 @@
 </g><g class="job j1">
   <text x="175" y="330" class="mono" font-size="15" fill="#e6e6e3">open xiaohan-desktop<tspan class="cursor" fill="#80dbc5"> ▋</tspan></text>
   <text x="824" y="330" text-anchor="end" class="sans" font-size="14" fill="#9caebf">桌面上的汉堡和图图</text>
-</g><g class="job j2">
-  <text x="175" y="330" class="mono" font-size="15" fill="#e6e6e3">open stock_board<tspan class="cursor" fill="#80dbc5"> ▋</tspan></text>
-  <text x="824" y="330" text-anchor="end" class="sans" font-size="14" fill="#9caebf">家人的自选行情</text>
 </g></g>
 <rect x=".5" y=".5" width="855" height="355" rx="11.5" fill="none" stroke="#2d3641"/>
 </svg>
