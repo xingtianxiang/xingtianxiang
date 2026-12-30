@@ -2,8 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/xingtianxiang/ai-collab-beta"><strong>AI Collab</strong></a>　·　
-  <a href="https://github.com/xingtianxiang/xiaohan-desktop"><strong>小汉桌宠</strong></a>　·　
-  <a href="https://github.com/xingtianxiang/stock_board"><strong>Stock Watch</strong></a>
+  <a href="https://github.com/xingtianxiang/xiaohan-desktop"><strong>小汉桌宠</strong></a>
 </p>
 
 我做 AI 应用开发。让一个 AI 写代码，另一个独立复核，谁先回消息都能对上原来的任务。这是我做 AI Collab 的起点。
